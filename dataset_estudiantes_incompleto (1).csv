@@ -1,0 +1,441 @@
+EDAD,SEXO,mes,Estación ,Nitritos,Leucocituria cualitativa,Leucocituria cuantitativa ,Bacteriuria,Infección del tracto urinario,Precipitación (mm),Nubosidad (%),Periodo Climático
+22.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,,Positivo,NO,90.0,,Época lluviosa (inicio)
+22.0,MASCULINO,ENERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,90.0,80.0,Época lluviosa (inicio)
+,MASCULINO,ENERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,,,Época lluviosa (inicio)
+,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,,Positivo,NO,90.0,,Época lluviosa (inicio)
+29.0,MASCULINO,ENERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,90.0,80.0,Época lluviosa (inicio)
+31.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,,Positivo,NO,90.0,80.0,Época lluviosa (inicio)
+36.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,90.0,80.0,Época lluviosa (inicio)
+37.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,90.0,80.0,Época lluviosa (inicio)
+,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,90.0,,Época lluviosa (inicio)
+38.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,90.0,,Época lluviosa (inicio)
+39.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,,Positivo,NO,90.0,80.0,Época lluviosa (inicio)
+39.0,MASCULINO,ENERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,90.0,,Época lluviosa (inicio)
+41.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,90.0,,Época lluviosa (inicio)
+41.0,MASCULINO,ENERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,90.0,80.0,Época lluviosa (inicio)
+44.0,MASCULINO,ENERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,90.0,,Época lluviosa (inicio)
+45.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,90.0,,Época lluviosa (inicio)
+47.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,90.0,,Época lluviosa (inicio)
+49.0,MASCULINO,ENERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,90.0,,Época lluviosa (inicio)
+,MASCULINO,ENERO,LLUVIOSA,,Negativo,,Negativo,NO,90.0,,Época lluviosa (inicio)
+,MASCULINO,ENERO,LLUVIOSA,,Negativo,,Negativo,NO,90.0,,Época lluviosa (inicio)
+53.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,,,Época lluviosa (inicio)
+,MASCULINO,ENERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,90.0,80.0,Época lluviosa (inicio)
+57.0,MASCULINO,ENERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,90.0,80.0,Época lluviosa (inicio)
+64.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,90.0,,Época lluviosa (inicio)
+64.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,90.0,80.0,Época lluviosa (inicio)
+68.0,MASCULINO,ENERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,90.0,,Época lluviosa (inicio)
+74.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,90.0,,Época lluviosa (inicio)
+74.0,MASCULINO,ENERO,LLUVIOSA,Negativo,Negativo,,Positivo,NO,90.0,80.0,Época lluviosa (inicio)
+79.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,,,Época lluviosa (inicio)
+79.0,FEMENINO,ENERO,LLUVIOSA,,Negativo,,Positivo,NO,90.0,80.0,Época lluviosa (inicio)
+79.0,MASCULINO,ENERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,90.0,,Época lluviosa (inicio)
+85.0,MASCULINO,ENERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,90.0,80.0,Época lluviosa (inicio)
+90.0,MASCULINO,ENERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,90.0,,Época lluviosa (inicio)
+23.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,110.0,82.0,Época lluviosa
+24.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Positivo,Negativo,Negativo,NO,,,Época lluviosa
+24.0,MASCULINO,FEBRERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,,82.0,Época lluviosa
+25.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,110.0,,Época lluviosa
+25.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,,,Época lluviosa
+26.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,,82.0,Época lluviosa
+,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,,,Época lluviosa
+29.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,110.0,82.0,Época lluviosa
+29.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,110.0,82.0,Época lluviosa
+30.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,110.0,,Época lluviosa
+32.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,110.0,82.0,Época lluviosa
+35.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,110.0,,Época lluviosa
+,FEMENINO,FEBRERO,LLUVIOSA,,Negativo,Negativo,Negativo,NO,110.0,82.0,Época lluviosa
+35.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,110.0,,Época lluviosa
+36.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Positivo,,Negativo,NO,110.0,,Época lluviosa
+36.0,MASCULINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,110.0,82.0,Época lluviosa
+38.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,,82.0,Época lluviosa
+,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,110.0,,Época lluviosa
+38.0,MASCULINO,FEBRERO,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,110.0,82.0,Época lluviosa
+39.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,110.0,,Época lluviosa
+39.0,MASCULINO,FEBRERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,,,Época lluviosa
+42.0,MASCULINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,,,Época lluviosa
+43.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,110.0,,Época lluviosa
+,MASCULINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,110.0,,Época lluviosa
+46.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,110.0,,Época lluviosa
+,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Positivo,NO,110.0,82.0,Época lluviosa
+46.0,MASCULINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,110.0,82.0,Época lluviosa
+49.0,MASCULINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,110.0,82.0,Época lluviosa
+56.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,,,Época lluviosa
+56.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Positivo,Negativo,Negativo,NO,110.0,,Época lluviosa
+57.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Positivo,NO,110.0,82.0,Época lluviosa
+60.0,MASCULINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,110.0,82.0,Época lluviosa
+,MASCULINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,110.0,,Época lluviosa
+,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,,82.0,Época lluviosa
+65.0,MASCULINO,FEBRERO,LLUVIOSA,,Negativo,Negativo,Negativo,NO,110.0,82.0,Época lluviosa
+66.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,110.0,82.0,Época lluviosa
+71.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,110.0,82.0,Época lluviosa
+74.0,MASCULINO,FEBRERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,110.0,82.0,Época lluviosa
+79.0,FEMENINO,FEBRERO,LLUVIOSA,,Negativo,,Positivo,NO,110.0,,Época lluviosa
+79.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Positivo,,Negativo,NO,110.0,82.0,Época lluviosa
+83.0,MASCULINO,FEBRERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,110.0,82.0,Época lluviosa
+84.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,110.0,,Época lluviosa
+85.0,MASCULINO,FEBRERO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,110.0,,Época lluviosa
+86.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,,,Época lluviosa
+,MASCULINO,FEBRERO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,110.0,82.0,Época lluviosa
+19.0,FEMENINO,MARZO,LLUVIOSA,Negativo,Negativo,,Positivo,NO,151.0,85.0,Pico Máximo de Lluvias
+22.0,MASCULINO,MARZO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,151.0,,Pico Máximo de Lluvias
+,FEMENINO,MARZO,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,151.0,,Pico Máximo de Lluvias
+31.0,FEMENINO,MARZO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,151.0,,Pico Máximo de Lluvias
+31.0,MASCULINO,MARZO,LLUVIOSA,,Negativo,,Negativo,NO,151.0,85.0,Pico Máximo de Lluvias
+32.0,MASCULINO,MARZO,LLUVIOSA,Negativo,Negativo,,Positivo,NO,151.0,85.0,Pico Máximo de Lluvias
+34.0,MASCULINO,MARZO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,151.0,85.0,Pico Máximo de Lluvias
+36.0,MASCULINO,MARZO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,151.0,,Pico Máximo de Lluvias
+38.0,FEMENINO,MARZO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,,,Pico Máximo de Lluvias
+38.0,FEMENINO,MARZO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,151.0,,Pico Máximo de Lluvias
+38.0,FEMENINO,MARZO,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,151.0,,Pico Máximo de Lluvias
+40.0,MASCULINO,MARZO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,151.0,85.0,Pico Máximo de Lluvias
+40.0,MASCULINO,MARZO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,151.0,85.0,Pico Máximo de Lluvias
+43.0,FEMENINO,MARZO,LLUVIOSA,,Negativo,Negativo,Positivo,NO,151.0,85.0,Pico Máximo de Lluvias
+53.0,FEMENINO,MARZO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,151.0,85.0,Pico Máximo de Lluvias
+53.0,MASCULINO,MARZO,LLUVIOSA,,Positivo,,Negativo,NO,151.0,,Pico Máximo de Lluvias
+,FEMENINO,MARZO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,151.0,85.0,Pico Máximo de Lluvias
+60.0,FEMENINO,MARZO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,151.0,85.0,Pico Máximo de Lluvias
+60.0,FEMENINO,MARZO,LLUVIOSA,,Negativo,,Negativo,NO,151.0,85.0,Pico Máximo de Lluvias
+,FEMENINO,MARZO,LLUVIOSA,,Negativo,,Negativo,NO,151.0,,Pico Máximo de Lluvias
+61.0,MASCULINO,MARZO,LLUVIOSA,Negativo,Negativo,,Positivo,NO,151.0,,Pico Máximo de Lluvias
+62.0,FEMENINO,MARZO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,151.0,,Pico Máximo de Lluvias
+67.0,FEMENINO,MARZO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,151.0,85.0,Pico Máximo de Lluvias
+70.0,MASCULINO,MARZO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,151.0,85.0,Pico Máximo de Lluvias
+,FEMENINO,MARZO,LLUVIOSA,,Negativo,,Negativo,NO,151.0,,Pico Máximo de Lluvias
+,MASCULINO,MARZO,LLUVIOSA,,Negativo,,Negativo,NO,151.0,85.0,Pico Máximo de Lluvias
+75.0,MASCULINO,MARZO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,151.0,85.0,Pico Máximo de Lluvias
+83.0,FEMENINO,MARZO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,151.0,,Pico Máximo de Lluvias
+85.0,FEMENINO,MARZO,LLUVIOSA,,Negativo,,Negativo,NO,,,Pico Máximo de Lluvias
+22.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,148.0,83.0,Época lluviosa
+23.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,,Negativo,NO,,,Época lluviosa
+26.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,,Positivo,NO,148.0,83.0,Época lluviosa
+28.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,,Negativo,NO,148.0,,Época lluviosa
+34.0,MASCULINO,ABRIL,LLUVIOSA,Negativo,Negativo,,Negativo,NO,148.0,83.0,Época lluviosa
+35.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,148.0,,Época lluviosa
+36.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,148.0,,Época lluviosa
+37.0,MASCULINO,ABRIL,LLUVIOSA,,Negativo,Negativo,Negativo,NO,148.0,83.0,Época lluviosa
+,MASCULINO,ABRIL,LLUVIOSA,,Negativo,Negativo,Positivo,NO,148.0,,Época lluviosa
+38.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,148.0,,Época lluviosa
+,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,,Negativo,NO,148.0,,Época lluviosa
+44.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,148.0,83.0,Época lluviosa
+51.0,MASCULINO,ABRIL,LLUVIOSA,Negativo,Negativo,,Negativo,NO,148.0,83.0,Época lluviosa
+53.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,148.0,83.0,Época lluviosa
+55.0,MASCULINO,ABRIL,LLUVIOSA,,Negativo,Negativo,Negativo,NO,148.0,,Época lluviosa
+56.0,MASCULINO,ABRIL,LLUVIOSA,Negativo,Negativo,,Negativo,NO,148.0,,Época lluviosa
+58.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,,Negativo,NO,148.0,,Época lluviosa
+61.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,,Positivo,NO,148.0,,Época lluviosa
+63.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,,Positivo,NO,148.0,,Época lluviosa
+65.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,,,Época lluviosa
+69.0,MASCULINO,ABRIL,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,148.0,,Época lluviosa
+71.0,MASCULINO,ABRIL,LLUVIOSA,Negativo,Negativo,,Negativo,NO,148.0,83.0,Época lluviosa
+77.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,,Negativo,NO,148.0,,Época lluviosa
+78.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,,Positivo,NO,,,Época lluviosa
+79.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,,Negativo,NO,148.0,83.0,Época lluviosa
+81.0,MASCULINO,ABRIL,LLUVIOSA,Negativo,Negativo,,Negativo,NO,148.0,,Época lluviosa
+,FEMENINO,MAYO,LLUVIOSA,Negativo,Negativo,,Positivo,NO,100.0,78.0,Transición
+28.0,FEMENINO,MAYO,LLUVIOSA,,Negativo,Negativo,Negativo,NO,100.0,78.0,Transición
+34.0,FEMENINO,MAYO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,100.0,78.0,Transición
+36.0,FEMENINO,MAYO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,100.0,,Transición
+38.0,FEMENINO,MAYO,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,100.0,78.0,Transición
+38.0,MASCULINO,MAYO,LLUVIOSA,Negativo,Negativo,,Positivo,NO,100.0,,Transición
+,FEMENINO,MAYO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,100.0,,Transición
+46.0,FEMENINO,MAYO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,100.0,,Transición
+48.0,FEMENINO,MAYO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,,78.0,Transición
+49.0,FEMENINO,MAYO,LLUVIOSA,,Negativo,,Positivo,NO,100.0,,Transición
+50.0,FEMENINO,MAYO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,,,Transición
+50.0,MASCULINO,MAYO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,100.0,78.0,Transición
+50.0,MASCULINO,MAYO,LLUVIOSA,,Negativo,,Positivo,NO,100.0,,Transición
+54.0,MASCULINO,MAYO,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,100.0,,Transición
+58.0,FEMENINO,MAYO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,100.0,,Transición
+62.0,FEMENINO,MAYO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,100.0,,Transición
+63.0,MASCULINO,MAYO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,,,Transición
+,FEMENINO,MAYO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,100.0,,Transición
+68.0,FEMENINO,MAYO,LLUVIOSA,Negativo,Negativo,,Positivo,NO,100.0,78.0,Transición
+79.0,FEMENINO,MAYO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,100.0,,Transición
+,MASCULINO,MAYO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,100.0,,Transición
+,MASCULINO,MAYO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,100.0,78.0,Transición
+20.0,FEMENINO,JUNIO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,50.0,,Inicio época seca
+24.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,65.0,Inicio época seca
+24.0,MASCULINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+,FEMENINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,,Inicio época seca
+27.0,FEMENINO,JUNIO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+28.0,FEMENINO,JUNIO,LLUVIOSA,Negativo,Negativo,,Negativo,NO,50.0,,Inicio época seca
+28.0,FEMENINO,JUNIO,LLUVIOSA,,Negativo,Negativo,Positivo,NO,,,Inicio época seca
+35.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+37.0,FEMENINO,JUNIO,LLUVIOSA,,Negativo,,Positivo,NO,50.0,,Inicio época seca
+42.0,MASCULINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,,Inicio época seca
+42.0,MASCULINO,JUNIO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,,,Inicio época seca
+45.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,,Inicio época seca
+,FEMENINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,,Inicio época seca
+52.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,,Inicio época seca
+,FEMENINO,JUNIO,LLUVIOSA,Negativo,Negativo,,Positivo,NO,,65.0,Inicio época seca
+56.0,FEMENINO,JUNIO,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+60.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,65.0,Inicio época seca
+61.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,65.0,Inicio época seca
+62.0,MASCULINO,JUNIO,LLUVIOSA,,Negativo,,Negativo,NO,50.0,,Inicio época seca
+70.0,FEMENINO,JUNIO,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,50.0,65.0,Inicio época seca
+72.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,65.0,Inicio época seca
+75.0,FEMENINO,JUNIO,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,50.0,,Inicio época seca
+19.0,MASCULINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,,Inicio época seca
+20.0,MASCULINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,65.0,Inicio época seca
+22.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,,Positivo,NO,,65.0,Inicio época seca
+24.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,,,Inicio época seca
+24.0,FEMENINO,JUNIO,SECA,Negativo,Positivo,,Negativo,NO,50.0,,Inicio época seca
+24.0,MASCULINO,JUNIO,SECA,,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+25.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+26.0,MASCULINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,65.0,Inicio época seca
+27.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+31.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+,MASCULINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,,65.0,Inicio época seca
+32.0,MASCULINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,,Inicio época seca
+34.0,MASCULINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,,Inicio época seca
+37.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,,Positivo,NO,,65.0,Inicio época seca
+38.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,65.0,Inicio época seca
+,MASCULINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+,MASCULINO,JUNIO,SECA,,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+44.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,,Inicio época seca
+45.0,FEMENINO,JUNIO,SECA,,Negativo,,Negativo,NO,50.0,,Inicio época seca
+46.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+46.0,MASCULINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+47.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+49.0,MASCULINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+52.0,FEMENINO,JUNIO,SECA,,Negativo,Negativo,Negativo,NO,,,Inicio época seca
+,FEMENINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,,Inicio época seca
+55.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,,Inicio época seca
+62.0,FEMENINO,JUNIO,SECA,,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+63.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+65.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,65.0,Inicio época seca
+65.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,,Positivo,NO,50.0,,Inicio época seca
+68.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,Negativo,Positivo,NO,50.0,65.0,Inicio época seca
+68.0,MASCULINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,65.0,Inicio época seca
+68.0,MASCULINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,,,Inicio época seca
+69.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,,,Inicio época seca
+74.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+77.0,MASCULINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+80.0,MASCULINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,65.0,Inicio época seca
+82.0,FEMENINO,JUNIO,SECA,Negativo,Negativo,Negativo,Negativo,NO,50.0,,Inicio época seca
+84.0,MASCULINO,JUNIO,SECA,,Negativo,,Negativo,NO,50.0,,Inicio época seca
+99.0,MASCULINO,JUNIO,SECA,Negativo,Negativo,,Negativo,NO,50.0,,Inicio época seca
+19.0,FEMENINO,AGOSTO,SECA,Negativo,Negativo,Negativo,Negativo,NO,14.0,,Pico de Sequía / Radiación
+25.0,FEMENINO,AGOSTO,SECA,Negativo,Negativo,Negativo,Negativo,NO,14.0,51.0,Pico de Sequía / Radiación
+29.0,MASCULINO,AGOSTO,SECA,Negativo,Negativo,Negativo,Negativo,NO,14.0,,Pico de Sequía / Radiación
+,FEMENINO,AGOSTO,SECA,Negativo,Negativo,Negativo,Negativo,NO,14.0,,Pico de Sequía / Radiación
+36.0,MASCULINO,AGOSTO,SECA,,Negativo,,Negativo,NO,14.0,51.0,Pico de Sequía / Radiación
+37.0,FEMENINO,AGOSTO,SECA,Negativo,Negativo,,Positivo,NO,14.0,51.0,Pico de Sequía / Radiación
+37.0,FEMENINO,AGOSTO,SECA,Negativo,Negativo,,Positivo,NO,14.0,,Pico de Sequía / Radiación
+41.0,FEMENINO,AGOSTO,SECA,Negativo,Negativo,,Positivo,NO,,,Pico de Sequía / Radiación
+41.0,MASCULINO,AGOSTO,SECA,Negativo,Negativo,,Negativo,NO,,,Pico de Sequía / Radiación
+52.0,MASCULINO,AGOSTO,SECA,Negativo,Negativo,Negativo,Negativo,NO,14.0,,Pico de Sequía / Radiación
+55.0,MASCULINO,AGOSTO,SECA,Negativo,Negativo,,Negativo,NO,14.0,,Pico de Sequía / Radiación
+57.0,FEMENINO,AGOSTO,SECA,,Negativo,Negativo,Negativo,NO,14.0,,Pico de Sequía / Radiación
+59.0,FEMENINO,AGOSTO,SECA,Negativo,Negativo,Negativo,Positivo,NO,14.0,,Pico de Sequía / Radiación
+59.0,MASCULINO,AGOSTO,SECA,Negativo,Negativo,Negativo,Negativo,NO,14.0,,Pico de Sequía / Radiación
+61.0,FEMENINO,AGOSTO,SECA,Negativo,Negativo,,Positivo,NO,14.0,51.0,Pico de Sequía / Radiación
+71.0,FEMENINO,AGOSTO,SECA,Negativo,Negativo,,Positivo,NO,14.0,,Pico de Sequía / Radiación
+72.0,FEMENINO,AGOSTO,SECA,Negativo,Negativo,,Negativo,NO,,,Pico de Sequía / Radiación
+75.0,FEMENINO,AGOSTO,SECA,Negativo,Negativo,,Negativo,NO,14.0,,Pico de Sequía / Radiación
+79.0,MASCULINO,AGOSTO,SECA,Negativo,Negativo,Negativo,Negativo,NO,14.0,51.0,Pico de Sequía / Radiación
+,MASCULINO,AGOSTO,SECA,Negativo,Negativo,,Negativo,NO,14.0,,Pico de Sequía / Radiación
+85.0,FEMENINO,AGOSTO,SECA,Negativo,Negativo,,Negativo,NO,,,Pico de Sequía / Radiación
+85.0,MASCULINO,AGOSTO,SECA,Negativo,Negativo,Negativo,Negativo,NO,,51.0,Pico de Sequía / Radiación
+,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,,Negativo,NO,40.0,60.0,Transición
+18.0,MASCULINO,SEPTIEMBRE,SECA,Negativo,Negativo,Negativo,Negativo,NO,40.0,60.0,Transición
+20.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,Negativo,Negativo,NO,40.0,,Transición
+23.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,Negativo,Negativo,NO,40.0,,Transición
+23.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,,Positivo,NO,40.0,60.0,Transición
+24.0,MASCULINO,SEPTIEMBRE,SECA,Negativo,Negativo,,Negativo,NO,40.0,60.0,Transición
+25.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,Negativo,Negativo,NO,40.0,,Transición
+,MASCULINO,SEPTIEMBRE,SECA,Negativo,Negativo,,Negativo,NO,40.0,,Transición
+32.0,FEMENINO,SEPTIEMBRE,SECA,,Negativo,Negativo,Negativo,NO,40.0,,Transición
+36.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,Negativo,Negativo,NO,,60.0,Transición
+37.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,Negativo,Negativo,NO,40.0,,Transición
+43.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,,Positivo,NO,,,Transición
+46.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,,Negativo,NO,,,Transición
+,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,Negativo,Positivo,NO,40.0,,Transición
+50.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,,Positivo,NO,,,Transición
+60.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,,Negativo,NO,40.0,,Transición
+,MASCULINO,SEPTIEMBRE,SECA,,Negativo,,Negativo,NO,40.0,60.0,Transición
+65.0,MASCULINO,SEPTIEMBRE,SECA,,Negativo,Negativo,Positivo,NO,40.0,,Transición
+65.0,MASCULINO,SEPTIEMBRE,SECA,Negativo,Negativo,Negativo,Negativo,NO,40.0,,Transición
+70.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,,Negativo,NO,,,Transición
+74.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,,Negativo,NO,40.0,,Transición
+79.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,Negativo,Negativo,NO,40.0,,Transición
+85.0,MASCULINO,SEPTIEMBRE,SECA,Negativo,Negativo,Negativo,Negativo,NO,40.0,,Transición
+86.0,MASCULINO,SEPTIEMBRE,SECA,Negativo,Negativo,,Negativo,NO,40.0,,Transición
+86.0,MASCULINO,SEPTIEMBRE,SECA,Negativo,Positivo,,Negativo,NO,,,Transición
+87.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,Negativo,Positivo,NO,40.0,,Transición
+25.0,FEMENINO,OCTUBRE,SECA,,Negativo,Negativo,Positivo,NO,85.0,75.0,Inicio de lluvias
+25.0,MASCULINO,OCTUBRE,SECA,Negativo,Negativo,Negativo,Negativo,NO,85.0,,Inicio de lluvias
+27.0,FEMENINO,OCTUBRE,SECA,Negativo,Positivo,Positivo,Negativo,NO,85.0,75.0,Inicio de lluvias
+28.0,FEMENINO,OCTUBRE,LLUVIOSA,Negativo,Negativo,,Positivo,NO,85.0,,Inicio de lluvias
+28.0,FEMENINO,OCTUBRE,SECA,Negativo,Positivo,,Negativo,NO,85.0,75.0,Inicio de lluvias
+31.0,MASCULINO,OCTUBRE,SECA,Negativo,Negativo,Negativo,Negativo,NO,85.0,75.0,Inicio de lluvias
+36.0,FEMENINO,OCTUBRE,SECA,Negativo,Negativo,Negativo,Negativo,NO,85.0,,Inicio de lluvias
+36.0,FEMENINO,OCTUBRE,LLUVIOSA,,Negativo,Negativo,Negativo,NO,85.0,,Inicio de lluvias
+42.0,FEMENINO,OCTUBRE,SECA,,Negativo,Negativo,Negativo,NO,85.0,,Inicio de lluvias
+44.0,FEMENINO,OCTUBRE,SECA,Negativo,Negativo,,Negativo,NO,85.0,,Inicio de lluvias
+48.0,MASCULINO,OCTUBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,85.0,75.0,Inicio de lluvias
+67.0,FEMENINO,OCTUBRE,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,,75.0,Inicio de lluvias
+67.0,FEMENINO,OCTUBRE,LLUVIOSA,,Negativo,Negativo,Negativo,NO,85.0,75.0,Inicio de lluvias
+67.0,MASCULINO,OCTUBRE,SECA,,Negativo,Negativo,Negativo,NO,85.0,,Inicio de lluvias
+,MASCULINO,OCTUBRE,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,85.0,75.0,Inicio de lluvias
+77.0,MASCULINO,OCTUBRE,SECA,Negativo,Negativo,Negativo,Negativo,NO,85.0,75.0,Inicio de lluvias
+,MASCULINO,OCTUBRE,SECA,Negativo,Negativo,,Negativo,NO,85.0,,Inicio de lluvias
+87.0,FEMENINO,OCTUBRE,SECA,Negativo,Negativo,,Negativo,NO,85.0,,Inicio de lluvias
+20.0,MASCULINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,,82.0,Época lluviosa
+27.0,FEMENINO,NOVIEMBRE,LLUVIOSA,,Negativo,,Positivo,NO,115.0,,Época lluviosa
+28.0,FEMENINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,,Positivo,NO,115.0,82.0,Época lluviosa
+28.0,MASCULINO,NOVIEMBRE,LLUVIOSA,,Negativo,,Negativo,NO,,,Época lluviosa
+30.0,MASCULINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,115.0,82.0,Época lluviosa
+,MASCULINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,115.0,,Época lluviosa
+38.0,MASCULINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,,,Época lluviosa
+38.0,MASCULINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,115.0,,Época lluviosa
+41.0,FEMENINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,,Positivo,NO,115.0,82.0,Época lluviosa
+46.0,FEMENINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,115.0,82.0,Época lluviosa
+53.0,FEMENINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,115.0,,Época lluviosa
+54.0,MASCULINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,115.0,,Época lluviosa
+60.0,FEMENINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,115.0,82.0,Época lluviosa
+64.0,FEMENINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,115.0,,Época lluviosa
+,MASCULINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,115.0,82.0,Época lluviosa
+66.0,FEMENINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,115.0,,Época lluviosa
+73.0,FEMENINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,115.0,,Época lluviosa
+79.0,FEMENINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,,,Época lluviosa
+81.0,MASCULINO,NOVIEMBRE,LLUVIOSA,,Negativo,,Positivo,NO,115.0,,Época lluviosa
+85.0,MASCULINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,115.0,82.0,Época lluviosa
+18.0,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,105.0,,Época lluviosa
+,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,,,Época lluviosa
+21.0,MASCULINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,105.0,81.0,Época lluviosa
+23.0,MASCULINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,,Positivo,NO,105.0,,Época lluviosa
+,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,105.0,,Época lluviosa
+28.0,FEMENINO,DICIEMBRE,LLUVIOSA,,Negativo,Negativo,Positivo,NO,105.0,81.0,Época lluviosa
+30.0,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,105.0,81.0,Época lluviosa
+,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,105.0,,Época lluviosa
+31.0,MASCULINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,105.0,81.0,Época lluviosa
+32.0,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,105.0,81.0,Época lluviosa
+33.0,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,105.0,,Época lluviosa
+,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,105.0,,Época lluviosa
+36.0,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,105.0,81.0,Época lluviosa
+39.0,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,105.0,81.0,Época lluviosa
+44.0,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,,Positivo,NO,105.0,,Época lluviosa
+54.0,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,,Positivo,NO,105.0,81.0,Época lluviosa
+,MASCULINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,105.0,81.0,Época lluviosa
+54.0,MASCULINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,,,Época lluviosa
+,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,,,Época lluviosa
+,MASCULINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,105.0,,Época lluviosa
+61.0,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,105.0,81.0,Época lluviosa
+61.0,MASCULINO,DICIEMBRE,LLUVIOSA,,Negativo,Negativo,Negativo,NO,105.0,,Época lluviosa
+77.0,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,Negativo,Positivo,NO,105.0,,Época lluviosa
+80.0,FEMENINO,DICIEMBRE,LLUVIOSA,,Negativo,,Negativo,NO,,81.0,Época lluviosa
+84.0,MASCULINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,Negativo,Negativo,NO,105.0,81.0,Época lluviosa
+85.0,MASCULINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,105.0,,Época lluviosa
+85.0,MASCULINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,NO,105.0,81.0,Época lluviosa
+87.0,FEMENINO,DICIEMBRE,LLUVIOSA,,Negativo,,Negativo,NO,105.0,,Época lluviosa
+27.0,FEMENINO,ENERO,LLUVIOSA,Positivo,Negativo,Positivo,Positivo,SI,90.0,80.0,Época lluviosa (inicio)
+29.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Negativo,,Positivo,SI,90.0,,Época lluviosa (inicio)
+33.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Positivo,,Positivo,SI,90.0,,Época lluviosa (inicio)
+35.0,FEMENINO,ENERO,LLUVIOSA,,Positivo,,Positivo,SI,90.0,80.0,Época lluviosa (inicio)
+36.0,FEMENINO,ENERO,LLUVIOSA,Positivo,Positivo,,Positivo,SI,90.0,,Época lluviosa (inicio)
+,MASCULINO,ENERO,LLUVIOSA,Negativo,Positivo,Positivo,Positivo,SI,90.0,,Época lluviosa (inicio)
+38.0,FEMENINO,ENERO,LLUVIOSA,Positivo,Positivo,Positivo,Positivo,SI,90.0,80.0,Época lluviosa (inicio)
+47.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Positivo,,Positivo,SI,90.0,80.0,Época lluviosa (inicio)
+62.0,MASCULINO,ENERO,LLUVIOSA,Negativo,Positivo,,Positivo,SI,90.0,80.0,Época lluviosa (inicio)
+63.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Positivo,,Positivo,SI,90.0,80.0,Época lluviosa (inicio)
+73.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Positivo,,Positivo,SI,90.0,,Época lluviosa (inicio)
+75.0,FEMENINO,ENERO,LLUVIOSA,Positivo,Positivo,,Positivo,SI,90.0,,Época lluviosa (inicio)
+79.0,FEMENINO,ENERO,LLUVIOSA,Negativo,Positivo,,Positivo,SI,90.0,,Época lluviosa (inicio)
+83.0,MASCULINO,ENERO,LLUVIOSA,Negativo,Positivo,,Positivo,SI,90.0,,Época lluviosa (inicio)
+99.0,MASCULINO,ENERO,LLUVIOSA,Positivo,Positivo,Positivo,Positivo,SI,90.0,80.0,Época lluviosa (inicio)
+20.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Negativo,Positivo,Positivo,SI,110.0,,Época lluviosa
+25.0,MASCULINO,FEBRERO,LLUVIOSA,Positivo,Positivo,,Positivo,SI,110.0,,Época lluviosa
+36.0,MASCULINO,FEBRERO,LLUVIOSA,,Positivo,,Positivo,SI,110.0,,Época lluviosa
+36.0,MASCULINO,FEBRERO,LLUVIOSA,Positivo,Negativo,Positivo,Positivo,SI,110.0,82.0,Época lluviosa
+49.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Positivo,,Positivo,SI,,,Época lluviosa
+53.0,FEMENINO,FEBRERO,LLUVIOSA,Positivo,Positivo,Positivo,Positivo,SI,110.0,,Época lluviosa
+55.0,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Positivo,Positivo,Positivo,SI,110.0,,Época lluviosa
+,FEMENINO,FEBRERO,LLUVIOSA,Negativo,Positivo,,Positivo,SI,110.0,82.0,Época lluviosa
+61.0,MASCULINO,FEBRERO,LLUVIOSA,Positivo,Positivo,,Positivo,SI,110.0,,Época lluviosa
+71.0,FEMENINO,FEBRERO,LLUVIOSA,Positivo,Positivo,Negativo,Positivo,SI,110.0,82.0,Época lluviosa
+79.0,MASCULINO,FEBRERO,LLUVIOSA,,Positivo,,Positivo,SI,110.0,82.0,Época lluviosa
+85.0,MASCULINO,FEBRERO,LLUVIOSA,Negativo,Positivo,,Positivo,SI,110.0,,Época lluviosa
+25.0,FEMENINO,MARZO,LLUVIOSA,Negativo,Positivo,Positivo,Positivo,SI,,85.0,Pico Máximo de Lluvias
+42.0,FEMENINO,MARZO,LLUVIOSA,Negativo,Positivo,,Positivo,SI,151.0,85.0,Pico Máximo de Lluvias
+51.0,FEMENINO,MARZO,LLUVIOSA,Positivo,Positivo,,Positivo,SI,151.0,85.0,Pico Máximo de Lluvias
+62.0,FEMENINO,MARZO,LLUVIOSA,Negativo,Positivo,Positivo,Positivo,SI,151.0,,Pico Máximo de Lluvias
+65.0,FEMENINO,MARZO,LLUVIOSA,Positivo,Positivo,,Positivo,SI,151.0,,Pico Máximo de Lluvias
+65.0,MASCULINO,MARZO,LLUVIOSA,Positivo,Positivo,,Positivo,SI,151.0,85.0,Pico Máximo de Lluvias
+67.0,FEMENINO,MARZO,LLUVIOSA,,Negativo,Positivo,Positivo,SI,151.0,,Pico Máximo de Lluvias
+75.0,MASCULINO,MARZO,LLUVIOSA,Negativo,Positivo,,Positivo,SI,151.0,85.0,Pico Máximo de Lluvias
+,MASCULINO,ABRIL,LLUVIOSA,Negativo,Positivo,Positivo,Positivo,SI,148.0,83.0,Época lluviosa
+,FEMENINO,ABRIL,LLUVIOSA,Negativo,Negativo,Positivo,Positivo,SI,148.0,83.0,Época lluviosa
+23.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Positivo,,Positivo,SI,148.0,,Época lluviosa
+36.0,MASCULINO,ABRIL,LLUVIOSA,Negativo,Positivo,,Positivo,SI,148.0,,Época lluviosa
+45.0,FEMENINO,ABRIL,LLUVIOSA,Negativo,Positivo,,Positivo,SI,148.0,83.0,Época lluviosa
+79.0,FEMENINO,ABRIL,LLUVIOSA,Positivo,Negativo,,Positivo,SI,,83.0,Época lluviosa
+,MASCULINO,ABRIL,LLUVIOSA,Positivo,Positivo,,Positivo,SI,148.0,,Época lluviosa
+,FEMENINO,MAYO,LLUVIOSA,,Positivo,Positivo,Positivo,SI,100.0,78.0,Transición
+28.0,FEMENINO,MAYO,LLUVIOSA,Negativo,Positivo,,Positivo,SI,100.0,78.0,Transición
+36.0,FEMENINO,MAYO,LLUVIOSA,,Positivo,,Positivo,SI,100.0,,Transición
+43.0,FEMENINO,MAYO,LLUVIOSA,,Positivo,Negativo,Positivo,SI,,,Transición
+50.0,MASCULINO,MAYO,LLUVIOSA,,Positivo,,Positivo,SI,100.0,,Transición
+,MASCULINO,MAYO,LLUVIOSA,Negativo,Positivo,Positivo,Positivo,SI,100.0,,Transición
+64.0,FEMENINO,MAYO,LLUVIOSA,Negativo,Positivo,,Positivo,SI,100.0,,Transición
+65.0,MASCULINO,MAYO,LLUVIOSA,Positivo,Positivo,,Positivo,SI,100.0,78.0,Transición
+80.0,MASCULINO,MAYO,LLUVIOSA,Positivo,Positivo,Positivo,Positivo,SI,100.0,,Transición
+48.0,FEMENINO,JUNIO,SECA,Negativo,Positivo,Positivo,Positivo,SI,50.0,,Inicio época seca
+48.0,MASCULINO,JUNIO,LLUVIOSA,Negativo,Negativo,Positivo,Positivo,SI,50.0,,Inicio época seca
+,MASCULINO,JUNIO,LLUVIOSA,Positivo,Positivo,Positivo,Positivo,SI,50.0,,Inicio época seca
+,MASCULINO,JUNIO,LLUVIOSA,,Positivo,Positivo,Positivo,SI,50.0,65.0,Inicio época seca
+61.0,MASCULINO,JUNIO,SECA,Negativo,Positivo,,Positivo,SI,50.0,,Inicio época seca
+65.0,FEMENINO,JUNIO,SECA,Negativo,Positivo,,Positivo,SI,50.0,,Inicio época seca
+69.0,FEMENINO,JUNIO,LLUVIOSA,Negativo,Positivo,Positivo,Positivo,SI,50.0,65.0,Inicio época seca
+70.0,MASCULINO,JUNIO,SECA,Negativo,Negativo,Positivo,Positivo,SI,50.0,,Inicio época seca
+75.0,FEMENINO,JUNIO,LLUVIOSA,Negativo,Positivo,Positivo,Positivo,SI,50.0,,Inicio época seca
+90.0,FEMENINO,JUNIO,LLUVIOSA,,Positivo,,Positivo,SI,50.0,,Inicio época seca
+26.0,MASCULINO,JULIO,SECA,Positivo,Positivo,,Positivo,SI,25.0,,Época seca
+,MASCULINO,JULIO,SECA,Positivo,Positivo,Positivo,Positivo,SI,25.0,,Época seca
+40.0,FEMENINO,JULIO,SECA,,Positivo,,Positivo,SI,,,Época seca
+,MASCULINO,JULIO,SECA,Negativo,Negativo,Negativo,Positivo,SI,25.0,,Época seca
+59.0,FEMENINO,JULIO,SECA,,Positivo,Positivo,Positivo,SI,,55.0,Época seca
+71.0,FEMENINO,JULIO,SECA,Positivo,Positivo,,Positivo,SI,25.0,,Época seca
+,FEMENINO,JULIO,SECA,Positivo,Positivo,Positivo,Positivo,SI,25.0,,Época seca
+79.0,FEMENINO,JULIO,SECA,Negativo,Positivo,Negativo,Positivo,SI,25.0,55.0,Época seca
+79.0,FEMENINO,JULIO,SECA,,Negativo,,Positivo,SI,25.0,,Época seca
+85.0,MASCULINO,JULIO,SECA,,Positivo,Negativo,Positivo,SI,25.0,55.0,Época seca
+91.0,MASCULINO,JULIO,SECA,Negativo,Positivo,,Positivo,SI,25.0,,Época seca
+,FEMENINO,AGOSTO,SECA,,Negativo,Positivo,Positivo,SI,14.0,51.0,Pico de Sequía / Radiación
+45.0,FEMENINO,AGOSTO,SECA,Positivo,Positivo,,Positivo,SI,14.0,,Pico de Sequía / Radiación
+58.0,FEMENINO,AGOSTO,SECA,,Positivo,Positivo,Positivo,SI,14.0,,Pico de Sequía / Radiación
+,FEMENINO,AGOSTO,SECA,Positivo,Positivo,,Positivo,SI,14.0,,Pico de Sequía / Radiación
+84.0,FEMENINO,AGOSTO,SECA,Negativo,Negativo,,Positivo,SI,,51.0,Pico de Sequía / Radiación
+,MASCULINO,AGOSTO,SECA,Positivo,Positivo,Positivo,Positivo,SI,14.0,,Pico de Sequía / Radiación
+,FEMENINO,SEPTIEMBRE,SECA,Positivo,Positivo,,Positivo,SI,40.0,,Transición
+27.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Positivo,,Positivo,SI,40.0,,Transición
+,MASCULINO,SEPTIEMBRE,SECA,Negativo,Negativo,Positivo,Positivo,SI,,60.0,Transición
+48.0,MASCULINO,SEPTIEMBRE,SECA,Positivo,Positivo,Positivo,Positivo,SI,40.0,,Transición
+68.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Negativo,,Positivo,SI,40.0,60.0,Transición
+74.0,MASCULINO,SEPTIEMBRE,SECA,,Positivo,Positivo,Positivo,SI,40.0,,Transición
+79.0,FEMENINO,SEPTIEMBRE,SECA,Negativo,Positivo,,Positivo,SI,40.0,,Transición
+91.0,MASCULINO,SEPTIEMBRE,SECA,Negativo,Positivo,,Positivo,SI,40.0,,Transición
+,FEMENINO,OCTUBRE,LLUVIOSA,Negativo,Negativo,,Positivo,SI,85.0,,Inicio de lluvias
+24.0,FEMENINO,OCTUBRE,SECA,Negativo,Positivo,Positivo,Positivo,SI,85.0,,Inicio de lluvias
+52.0,FEMENINO,OCTUBRE,SECA,Negativo,Positivo,Positivo,Positivo,SI,85.0,,Inicio de lluvias
+,FEMENINO,OCTUBRE,SECA,Negativo,Negativo,Positivo,Positivo,SI,85.0,75.0,Inicio de lluvias
+77.0,FEMENINO,OCTUBRE,SECA,Negativo,Positivo,Positivo,Positivo,SI,85.0,,Inicio de lluvias
+,FEMENINO,NOVIEMBRE,LLUVIOSA,Negativo,Negativo,,Positivo,SI,,,Época lluviosa
+68.0,FEMENINO,NOVIEMBRE,LLUVIOSA,,Positivo,,Positivo,SI,115.0,,Época lluviosa
+71.0,FEMENINO,NOVIEMBRE,LLUVIOSA,Positivo,Positivo,,Positivo,SI,115.0,,Época lluviosa
+83.0,FEMENINO,NOVIEMBRE,LLUVIOSA,Positivo,Positivo,,Positivo,SI,115.0,,Época lluviosa
+22.0,FEMENINO,DICIEMBRE,LLUVIOSA,,Positivo,,Positivo,SI,105.0,,Época lluviosa
+33.0,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Positivo,Positivo,Positivo,SI,105.0,,Época lluviosa
+33.0,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,,Positivo,SI,105.0,81.0,Época lluviosa
+37.0,FEMENINO,DICIEMBRE,LLUVIOSA,,Positivo,,Positivo,SI,105.0,81.0,Época lluviosa
+,FEMENINO,DICIEMBRE,LLUVIOSA,Positivo,Negativo,,Positivo,SI,105.0,,Época lluviosa
+43.0,FEMENINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,Positivo,Positivo,SI,105.0,,Época lluviosa
+79.0,FEMENINO,DICIEMBRE,LLUVIOSA,,Positivo,Positivo,Positivo,SI,105.0,81.0,Época lluviosa
+83.0,FEMENINO,DICIEMBRE,LLUVIOSA,Positivo,Positivo,,Positivo,SI,105.0,,Época lluviosa
+92.0,MASCULINO,DICIEMBRE,LLUVIOSA,Negativo,Negativo,,Negativo,SI,,,Época lluviosa
+46.0,MASCULINO,JULIO,SECA,Positivo,Positivo,Positivo,Positivo,SI,25.0,,Época seca
+52.0,MASCULINO,JULIO,SECA,Negativo,Negativo,,Positivo,SI,25.0,55.0,Época seca
+79.0,FEMENINO,AGOSTO,SECA,Negativo,Negativo,Positivo,Positivo,SI,14.0,51.0,Pico de Sequía / Radiación
+,FEMENINO,SEPTIEMBRE,SECA,,Positivo,Positivo,Positivo,SI,40.0,,Transición
+,FEMENINO,OCTUBRE,SECA,Negativo,Positivo,,Positivo,SI,85.0,,Inicio de lluvias
